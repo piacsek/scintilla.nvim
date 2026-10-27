@@ -12,9 +12,11 @@ A family of "deep" gemstone colorschemes forked from Neovim's bundled
   `scintilla.palettes.<variant>` and applies it as `scintilla-<variant>`.
 - `lua/scintilla/palettes/<gem>.lua` — a palette table. Every palette must define
   the full semantic key contract (see `amethyst.lua` for the canonical list:
-  surfaces, text, syntax, accents). Two optional keys: `cursor` (a hex string
-  overriding the `Cursor` block color, which otherwise derives from `string`) and
-  `ansi` (a 0–15-keyed table overriding `g:terminal_color_*`; see below).
+  surfaces, text, syntax, accents). Optional keys: `cursor` (a hex string
+  overriding the `Cursor` block color, which otherwise derives from `string`),
+  `func_call` (color for function/method *calls*, falling back to `func`; when set,
+  LSP declaration/definition modifiers keep `func`) and `ansi` (a 0–15-keyed
+  table overriding `g:terminal_color_*`; see below).
 - `colors/scintilla-<gem>.lua` — one line: `require("scintilla").load("<gem>")`.
 
 Adding a gem = a new palette file + a one-line colors file. No core changes.
@@ -35,6 +37,13 @@ cornflower keys) with cyan/yellow pops.
 - **ruby** (maroon bg): warm core — golds, corals, rose-red modules — with one
   cool teal accent for atoms/keys (the "cyan relief" role).
 - **jade** (green bg): green/teal/cyan core with a warm gold (strings) as the pop.
+- **onyx** (neutral near-black): the *calm* variant, Alabaster-style. Fewer colors
+  to distract, but not monochromatic. Keywords, calls (`func_call`), variables,
+  `special` and `preproc` are deliberately plain `fg_normal`; definitions
+  (`func`), modules and types share one blue; keys/atoms/constants a dimmer steel
+  blue; strings the single amber pop; comments a quiet warm grey. Don't add hues
+  to onyx: new tokens map onto these roles. Consequence: `Search` (bg =
+  `variable`) is a light-grey block, which is intended.
 
 **`Visual` is background-only** — the core sets `bg = bg_visual` and no
 foreground, so each token keeps its own syntax color *through* the selection

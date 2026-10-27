@@ -45,6 +45,16 @@ into full-spectrum "fire."
 | --- | --- |
 | ![](samples/screenshots/diamond-tsx.png) | ![](samples/screenshots/diamond-ex.png) |
 
+### ⚫ `scintilla-onyx`
+
+The calm variant: a neutral near-black with only a few colors. Keywords, calls
+and variables stay plain; definitions, modules and types are blue, strings and
+numbers amber, keys and atoms a dim steel blue.
+
+| `showcase.tsx` | `showcase.ex` |
+| --- | --- |
+| ![](samples/screenshots/onyx-tsx.png) | ![](samples/screenshots/onyx-ex.png) |
+
 ## What's different from zaibatsu
 
 - **Statusline** is a softer accent surface instead of bright white.
