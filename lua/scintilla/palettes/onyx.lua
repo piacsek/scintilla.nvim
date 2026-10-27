@@ -7,7 +7,7 @@ return {
 	comment = "#77736d", string = "#e3b56f", variable = plain, keyword = plain,
 	type = "#82b4e6", special = plain, preproc = plain,
 	func = "#82b4e6", func_call = plain, module = "#82b4e6", key = "#a7bdd2", constant = "#a7bdd2",
-	cursor = "#e3b56f", accent = "#e3b56f", match = "#82b4e6",
+	cursor = "#82b4e6", accent = "#e3b56f", match = "#82b4e6",
 	ansi = {
 		[1] = "#d76a6a", [2] = "#8fbf6f", [3] = "#e3b56f", [4] = "#6f9fd8", [5] = "#b88ad8",
 		[6] = "#6fbfbf", [7] = "#c8c8c8", [8] = "#6e6e6e", [9] = "#ef8585", [10] = "#a7d987",
