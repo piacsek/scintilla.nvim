@@ -169,10 +169,11 @@ function M.apply(name, p)
 
 	-- Function/method calls + declarations. Distinct from variables, strings,
 	-- keys, keywords. Covers JS/TS + Elixir.
+	local func_call = p.func_call or p.func
 	hl("@function", { fg = p.func })
-	hl("@function.call", { fg = p.func })
+	hl("@function.call", { fg = func_call })
 	hl("@function.method", { fg = p.func })
-	hl("@function.method.call", { fg = p.func })
+	hl("@function.method.call", { fg = func_call })
 
 	-- Module / namespace names — bold. Elixir modules, TS classes &
 	-- constructors all share this styling.
@@ -195,8 +196,15 @@ function M.apply(name, p)
 	-- These override treesitter once the server attaches; keep our colors
 	-- stable across pre-/post-LSP transitions.
 	hl("@lsp.type.property", { fg = p.key })
-	hl("@lsp.type.function", { fg = p.func })
-	hl("@lsp.type.method", { fg = p.func })
+	hl("@lsp.type.function", { fg = func_call })
+	hl("@lsp.type.method", { fg = func_call })
+	if p.func_call then
+		for _, kind in ipairs({ "function", "method" }) do
+			for _, mod in ipairs({ "declaration", "definition" }) do
+				hl("@lsp.typemod." .. kind .. "." .. mod, { fg = p.func })
+			end
+		end
+	end
 	hl("@lsp.type.module", { fg = p.module, bold = true })
 	hl("@lsp.type.namespace", { fg = p.module, bold = true })
 	hl("@lsp.type.class", { fg = p.module, bold = true })
