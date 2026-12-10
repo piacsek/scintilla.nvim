@@ -15,8 +15,12 @@ A family of "deep" gemstone colorschemes forked from Neovim's bundled
   surfaces, text, syntax, accents). Optional keys: `cursor` (a hex string
   overriding the `Cursor` block color, which otherwise derives from `string`),
   `func_call` (color for function/method *calls*, falling back to `func`; when set,
-  LSP declaration/definition modifiers keep `func`) and `ansi` (a 0–15-keyed
-  table overriding `g:terminal_color_*`; see below).
+  LSP declaration/definition modifiers keep `func`), `ansi` (a 0–15-keyed
+  table overriding `g:terminal_color_*`; see below) and `overrides` (a table of
+  `group = nvim_set_hl opts`, applied last; for typography like bold/italic and
+  groups the semantic keys can't reach, e.g. obsidian's blue bold `@number`).
+  Keep overrides small and built from the palette's own colors; if several
+  variants need the same override, promote it to a semantic key instead.
 - `colors/scintilla-<gem>.lua` — one line: `require("scintilla").load("<gem>")`.
 
 Adding a gem = a new palette file + a one-line colors file. No core changes.
@@ -42,6 +46,21 @@ cornflower keys) with cyan/yellow pops.
   blue; strings the single amber pop; comments a quiet warm grey. Don't add hues
   to onyx: new tokens map onto these roles. Consequence: `Search` (bg =
   `variable`) is a light-grey block, which is intended.
+- **obsidian** (blue-black glass): the *loud* counterpart to onyx, a port of the
+  owner's high-contrast.nvim. Orange keywords, yellow functions, bold teal
+  modules, green strings, pink keys/atoms, italic violet constants, bold blue
+  numbers, italic sky comments. Typography (bold/italic) is part of its
+  identity and lives in its `overrides`.
+- **topaz** (honey-brown bg): the warm dark variant. Copper/amber/gold core with
+  teal strings and steel-blue keys as the cool pops. Keep the bg amber, never
+  red (the deleted ruby variant's red bg was ugly) or gruvbox grey-brown.
+- **opal** (milky slate bg): the deliberate exception to hue anchoring. Smoky
+  pastels spread across the whole wheel, harmonized by near-equal lightness
+  and restrained chroma instead of a shared hue. Keep new tokens in that
+  lightness band.
+- **pearl** (blush ivory, light): diamond's warm counterpart. Plum keywords,
+  oxblood modules, bronze functions, moss strings; ink-blue types and teal keys
+  for relief. Follows the light-variant rules below.
 
 **`Visual` is background-only** — the core sets `bg = bg_visual` and no
 foreground, so each token keeps its own syntax color *through* the selection

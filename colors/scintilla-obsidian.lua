@@ -1,0 +1,1 @@
+require("scintilla").load("obsidian")

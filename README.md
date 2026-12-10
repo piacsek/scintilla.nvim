@@ -49,6 +49,44 @@ numbers amber, keys and atoms a dim steel blue.
 | --- | --- |
 | ![](samples/screenshots/onyx-tsx.png) | ![](samples/screenshots/onyx-ex.png) |
 
+### ⚫ `scintilla-obsidian`
+
+The loud counterpart to onyx, ported from
+[high-contrast.nvim](https://github.com/piacsek/high-contrast.nvim): volcanic
+blue-black glass with orange keywords, yellow functions, bold teal modules,
+green strings, bold blue numbers and italic comments and constants.
+
+| `showcase.tsx` | `showcase.ex` |
+| --- | --- |
+| ![](samples/screenshots/obsidian-tsx.png) | ![](samples/screenshots/obsidian-ex.png) |
+
+### 🟠 `scintilla-topaz`
+
+Imperial topaz: a deep honey-brown background with copper keywords, amber
+modules and gold functions, relieved by teal strings and steel-blue keys.
+
+| `showcase.tsx` | `showcase.ex` |
+| --- | --- |
+| ![](samples/screenshots/topaz-tsx.png) | ![](samples/screenshots/topaz-ex.png) |
+
+### 🔘 `scintilla-opal`
+
+Black opal: a milky slate background with smoky pastels across the whole
+spectrum, held together by equal lightness instead of a shared hue.
+
+| `showcase.tsx` | `showcase.ex` |
+| --- | --- |
+| ![](samples/screenshots/opal-tsx.png) | ![](samples/screenshots/opal-ex.png) |
+
+### ⚪ `scintilla-pearl`
+
+The warm light variant: blush ivory with plum keywords, oxblood modules, bronze
+functions and moss strings, with ink-blue types and teal keys for relief.
+
+| `showcase.tsx` | `showcase.ex` |
+| --- | --- |
+| ![](samples/screenshots/pearl-tsx.png) | ![](samples/screenshots/pearl-ex.png) |
+
 ## What's different from zaibatsu
 
 - **Statusline** is a softer accent surface instead of bright white.

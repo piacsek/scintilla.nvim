@@ -1,0 +1,71 @@
+local c = {
+	fg = "#ebebeb",
+	orange = "#ed864a",
+	yellow = "#ffcf40",
+	teal = "#5be7f5",
+	cyan = "#37cccc",
+	green = "#5cba42",
+	blue = "#4aa8ff",
+	pink = "#ed94ff",
+	violet = "#a990ff",
+	sky = "#7ec3e6",
+}
+
+return {
+	bg = "#101118",
+	bg_float = "#1a1726",
+	bg_inactive = "#14151d",
+	bg_dim = "#1f2030",
+	bg_active = "#2c2a48",
+	bg_winbar = "#16171f",
+	bg_cursorline = "#161a33",
+	bg_colorcolumn = "#1b1d2e",
+	bg_visual = "#123a52",
+
+	fg_normal = c.fg,
+	fg = "#d4d4dc",
+	fg_muted = "#6b6d80",
+	fg_dim = "#999aa8",
+	fg_bright = "#f2f2f5",
+
+	comment = c.sky,
+	string = c.green,
+	variable = c.fg,
+	keyword = c.orange,
+	type = c.teal,
+	special = c.orange,
+	preproc = c.orange,
+
+	func = c.yellow,
+	module = c.teal,
+	key = c.pink,
+	constant = c.violet,
+
+	cursor = c.orange,
+	accent = c.yellow,
+	match = c.orange,
+
+	ansi = {
+		[1] = "#f0555a", [2] = "#5cba42", [3] = "#ffcf40", [4] = "#4a9dff",
+		[5] = "#d77bff", [6] = "#37cccc", [7] = "#d4d4dc", [8] = "#6b6d80",
+		[9] = "#ff7b7b", [10] = "#7ad65f", [11] = "#ffe07a", [12] = "#7ab8ff",
+		[13] = "#ed94ff", [14] = "#5be7f5", [15] = "#f2f2f5",
+	},
+
+	overrides = {
+		Comment = { fg = c.sky, italic = true },
+		Constant = { fg = c.violet, italic = true },
+		String = { fg = c.green },
+		Character = { fg = c.green },
+		Number = { fg = c.blue, bold = true },
+		Float = { fg = c.blue, bold = true },
+		Boolean = { fg = c.violet, italic = true },
+		["@constant.elixir"] = { fg = c.violet, italic = true },
+		["@string.special.symbol"] = { fg = c.pink, italic = true },
+		["@type.builtin"] = { fg = c.cyan, bold = true },
+		["@tag.attribute"] = { fg = c.pink },
+		["@operator"] = { fg = c.orange },
+		["@punctuation.bracket"] = { fg = c.blue },
+		["@punctuation.delimiter"] = { fg = c.orange, bold = true },
+	},
+}

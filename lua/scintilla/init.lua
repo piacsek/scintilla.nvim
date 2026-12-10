@@ -210,6 +210,10 @@ function M.apply(name, p)
 	hl("@lsp.type.class", { fg = p.module, bold = true })
 	hl("@lsp.type.enumMember", { link = "@variable.member" })
 	hl("@lsp.typemod.enumMember.readonly", { link = "@variable.member" })
+
+	for group, opts in pairs(p.overrides or {}) do
+		hl(group, opts)
+	end
 end
 
 -- Convenience loader: `require("scintilla").load("amethyst")` loads the palette
