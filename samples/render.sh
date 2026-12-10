@@ -13,7 +13,7 @@
 #
 # Usage:
 #   samples/render.sh                 # all variants
-#   samples/render.sh ruby jade       # only the named variants
+#   samples/render.sh jade sapphire   # only the named variants
 set -e
 
 REPO="${0:A:h:h}"                       # repo root (this file is samples/render.sh)

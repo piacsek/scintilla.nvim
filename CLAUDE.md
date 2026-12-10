@@ -1,7 +1,7 @@
 # scintilla.nvim — repo guide
 
 A family of "deep" gemstone colorschemes forked from Neovim's bundled
-`zaibatsu`. Each variant is `scintilla-<gem>` (amethyst, ruby, jade, sapphire, …).
+`zaibatsu`. Each variant is `scintilla-<gem>` (amethyst, jade, sapphire, …).
 
 ## Architecture
 
@@ -34,8 +34,6 @@ plus a complementary pop or two for relief and token separation.** This is why
 amethyst works — a purple-family core (violet modules, lavender constants,
 cornflower keys) with cyan/yellow pops.
 
-- **ruby** (maroon bg): warm core — golds, corals, rose-red modules — with one
-  cool teal accent for atoms/keys (the "cyan relief" role).
 - **jade** (green bg): green/teal/cyan core with a warm gold (strings) as the pop.
 - **onyx** (neutral near-black): the *calm* variant, Alabaster-style. Fewer colors
   to distract, but not monochromatic. Keywords, calls (`func_call`), variables,
@@ -128,7 +126,7 @@ colors), regenerate the gallery so the README stays truthful:
 
 ```sh
 samples/render.sh            # all variants (auto-discovered from palettes/)
-samples/render.sh ruby jade  # only the named ones
+samples/render.sh jade sapphire  # only the named ones
 ```
 
 The script drives `nvim :TOhtml` → headless Google Chrome → ImageMagick (no live

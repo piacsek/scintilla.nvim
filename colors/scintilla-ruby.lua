@@ -1,1 +1,0 @@
-require("scintilla").load("ruby")

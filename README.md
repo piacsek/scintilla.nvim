@@ -18,12 +18,6 @@ over the same shared highlight set.
 | --- | --- |
 | ![](samples/screenshots/amethyst-tsx.png) | ![](samples/screenshots/amethyst-ex.png) |
 
-### 🔴 `scintilla-ruby`
-
-| `showcase.tsx` | `showcase.ex` |
-| --- | --- |
-| ![](samples/screenshots/ruby-tsx.png) | ![](samples/screenshots/ruby-ex.png) |
-
 ### 🟢 `scintilla-jade`
 
 | `showcase.tsx` | `showcase.ex` |
@@ -96,7 +90,7 @@ Every variant defines the full mirroring surface: `Normal`, `Cursor`,
 `Visual`, and all 16 `g:terminal_color_*` ANSI slots tuned to the gem's
 palette. Pair it with
 [ghostty-mirror.nvim](https://github.com/piacsek/ghostty-mirror.nvim) and
-`:colorscheme scintilla-ruby` flips [Ghostty](https://ghostty.org) — and
+`:colorscheme scintilla-sapphire` flips [Ghostty](https://ghostty.org) — and
 optionally your tmux statusline — to match, instantly, across every open
 window. No theme files to author: ghostty-mirror generates them from the
 palette, and its per-theme overrides key naturally to the variant names

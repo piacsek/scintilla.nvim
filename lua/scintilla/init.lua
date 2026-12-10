@@ -1,7 +1,7 @@
 -- scintilla.nvim
 -- A family of "deep" colorschemes forked from Neovim's bundled `zaibatsu`, with
 -- friendlier popup, statusline, and treesitter/LSP highlighting tuned for
--- everyday TS + Elixir. Each variant (amethyst, ruby, …) supplies its own
+-- everyday TS + Elixir. Each variant (amethyst, …) supplies its own
 -- palette; the highlight logic below is shared across all of them.
 --
 -- The palette is a full semantic contract — see lua/scintilla/palettes/amethyst.lua
