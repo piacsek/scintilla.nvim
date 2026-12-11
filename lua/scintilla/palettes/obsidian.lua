@@ -9,6 +9,7 @@ local c = {
 	pink = "#ed94ff",
 	violet = "#a990ff",
 	sky = "#7ec3e6",
+	cursor = "#9d6bff",
 }
 
 return {
@@ -41,7 +42,7 @@ return {
 	key = c.pink,
 	constant = c.violet,
 
-	cursor = "#9d6bff",
+	cursor = c.cursor,
 	accent = c.yellow,
 	match = c.orange,
 
@@ -53,6 +54,7 @@ return {
 	},
 
 	overrides = {
+		Cursor = { fg = "#ffffff", bg = c.cursor },
 		Comment = { fg = c.sky, italic = true },
 		Constant = { fg = c.violet, italic = true },
 		String = { fg = c.green },
