@@ -41,7 +41,7 @@ return {
 	key = c.pink,
 	constant = c.violet,
 
-	cursor = c.orange,
+	cursor = "#8547ff",
 	accent = c.yellow,
 	match = c.orange,
 
