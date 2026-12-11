@@ -46,8 +46,9 @@ cornflower keys) with cyan/yellow pops.
   blue; strings the single amber pop; comments a quiet warm grey. Don't add hues
   to onyx: new tokens map onto these roles. Consequence: `Search` (bg =
   `variable`) is a light-grey block, which is intended.
-- **obsidian** (blue-black glass): the *loud* counterpart to onyx, a port of the
-  owner's high-contrast.nvim. Orange keywords, yellow functions, bold teal
+- **obsidian** (neutral `#131314`): the *loud* counterpart to onyx, a port of
+  the owner's high-contrast.nvim. Background, navy cursorline and `ansi` are
+  pinned to high-contrast's exact values. Orange keywords, yellow functions, bold teal
   modules, green strings, pink keys/atoms, italic violet constants, bold blue
   numbers, italic sky comments. Typography (bold/italic) is part of its
   identity and lives in its `overrides`.

@@ -52,9 +52,10 @@ numbers amber, keys and atoms a dim steel blue.
 ### ⚫ `scintilla-obsidian`
 
 The loud counterpart to onyx, ported from
-[high-contrast.nvim](https://github.com/piacsek/high-contrast.nvim): volcanic
-blue-black glass with orange keywords, yellow functions, bold teal modules,
-green strings, bold blue numbers and italic comments and constants.
+[high-contrast.nvim](https://github.com/piacsek/high-contrast.nvim) with its
+`#131314` background, navy cursorline and terminal colors: orange keywords,
+yellow functions, bold teal modules, green strings, bold blue numbers and
+italic comments and constants.
 
 | `showcase.tsx` | `showcase.ex` |
 | --- | --- |

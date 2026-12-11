@@ -12,14 +12,14 @@ local c = {
 }
 
 return {
-	bg = "#101118",
-	bg_float = "#1a1726",
-	bg_inactive = "#14151d",
-	bg_dim = "#1f2030",
-	bg_active = "#2c2a48",
-	bg_winbar = "#16171f",
-	bg_cursorline = "#161a33",
-	bg_colorcolumn = "#1b1d2e",
+	bg = "#131314",
+	bg_float = "#1b1b1d",
+	bg_inactive = "#161617",
+	bg_dim = "#222224",
+	bg_active = "#2d2240",
+	bg_winbar = "#161617",
+	bg_cursorline = "#000066",
+	bg_colorcolumn = "#1e1e20",
 	bg_visual = "#123a52",
 
 	fg_normal = c.fg,
@@ -46,10 +46,10 @@ return {
 	match = c.orange,
 
 	ansi = {
-		[1] = "#f0555a", [2] = "#5cba42", [3] = "#ffcf40", [4] = "#4a9dff",
-		[5] = "#d77bff", [6] = "#37cccc", [7] = "#d4d4dc", [8] = "#6b6d80",
-		[9] = "#ff7b7b", [10] = "#7ad65f", [11] = "#ffe07a", [12] = "#7ab8ff",
-		[13] = "#ed94ff", [14] = "#5be7f5", [15] = "#f2f2f5",
+		[1] = "#fa3232", [2] = "#54b33e", [3] = "#ffcf40", [4] = "#1aabff",
+		[5] = "#ff96ff", [6] = "#37cccc", [7] = "#bcc2be", [8] = "#666666",
+		[9] = "#f2495a", [10] = "#62cc47", [11] = "#ffef28", [12] = "#33ccff",
+		[13] = "#ed94ff", [14] = "#5be7f5", [15] = "#ebebeb",
 	},
 
 	overrides = {
